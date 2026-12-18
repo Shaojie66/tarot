@@ -10,10 +10,11 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "check": "pnpm check:rules && pnpm lint && pnpm typecheck && pnpm test",
     "e2e": "playwright test",
     "eval:live": "vitest run --config vitest.live.config.mts",
-    "local:coverage": "node scripts/local-coverage.mjs"
+    "local:coverage": "node scripts/local-coverage.mjs",
+    "check:rules": "node scripts/check-rules.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.132.1",
